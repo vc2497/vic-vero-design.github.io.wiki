@@ -1,4 +1,4 @@
-![](https://github.com/vc2497/ux-portfolio/commit/638835cde9c94c3b0c2ad95d789ecccccb413bb4#diff-d5adb6ad5c3245a3b68afd113b8c326f)
+![](https://github.com/vc2497/ux-portfolio/blob/master/me.jpg?raw=true)
 
 # 300 Word Bio
 Victoria Coronado is a graduate of Eastern Washington University with a Bachelors in Visual Communication Design and a minor in Studio Art. Whether she is on stage or at the computer, Victoria has been a keen storyteller and performer for most of her life, and creates with the idea that "everyone is a beginner at something."
