@@ -17,3 +17,5 @@
 *INNC Connection Website
 *Dashboard
 *EWU VCD Website
+*EarthDay 2019 Palouse Poster/Digital Info
+*2019 Poetry Slam Posters
