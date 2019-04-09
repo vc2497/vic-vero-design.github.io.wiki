@@ -1,10 +1,19 @@
 # Write a Mini-Case study 
 
-## Components
+## Overview: (Why does this thing exist? What is it? Goals of Portfolio)
 
--Domain Name
--Bio
--Projects with: metadata, images, process descriptions
--Prototypes
+## Design Process: ( Definition, Discovery, Design )
+### Definition:
+* Be consistent, Be Clear, Have Expectations
+### Discovery:
+* Site Visits, Experience Maps, Interviews, research, usability testing
+### Design:
+* What is your brand identity? * Type, color, etc 
 
+## Projects:
 
+*EASE Prototype Website
+*EASE Prototype Website - Mobile
+*INNC Connection Website
+*Dashboard
+*EWU VCD Website
