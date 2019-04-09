@@ -2,3 +2,9 @@
 
 ## Components
 
+-Domain Name
+-Bio
+-Projects with: metadata, images, process descriptions
+-Prototypes
+
+
