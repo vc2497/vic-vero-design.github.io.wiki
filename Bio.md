@@ -7,10 +7,6 @@ Victoria is thorough, efficient, and has an eye for detail. She is dedicated to 
 
 Coming from a long line of diligent, hard-working people who did the job no matter the circumstances, Ms.Coronado is driven by the influential people in her life that have taught her the importance of hard-work. Victoria's main values are family, community, and conservation, and Victoria refuses to do work that doesn't somehow benefit the community it is being made in/for. Victoria strongly believes in looking at situations through the eyes of many perspectives, and understands that telling the right story involves diving deeper and finding out more than what may be seen on the surface. 
 
-Victoria believes in the power that small communities have, coming from a background of working for the Mid-Columbia Library District. 
-
-
-
 
 # 150 Word Bio
 
