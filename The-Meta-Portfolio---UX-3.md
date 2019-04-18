@@ -15,7 +15,6 @@
 *EASE Prototype Website
 *EASE Prototype Website - Mobile
 *INNC Connection Website
+*Doh-mination Game
 *Dashboard
 *EWU VCD Website
-*EarthDay 2019 Palouse Poster/Digital Info
-*2019 Poetry Slam Posters
