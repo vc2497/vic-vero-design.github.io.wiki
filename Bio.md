@@ -16,7 +16,7 @@ Coming from a long line of diligent, hard-working people who did the job no matt
 
 # Elevator Pitch
 
-Whether I am on stage or at the computer, Victoria has been a keen storyteller and performer for most of her life, and creates with the idea that "everyone is a beginner at something." Victoria refuses to do work that doesn't somehow benefit the community it is being made in/for. Victoria strongly believes in looking at situations through the eyes of many perspectives, and understands that the value of myself as a designer/storyteller is based on the quality of questions I ask.
+Whether Victoria is on stage or at the computer, Victoria has been a keen storyteller and performer for most of her life, and creates with the idea that "everyone is a beginner at something." Victoria refuses to do work that doesn't somehow benefit the community it is being made for. Victoria strongly believes in looking at situations through the eyes of many perspectives, and understands that the value of herself as a designer/storyteller is based on the quality of questions she asks.
 
 
 
